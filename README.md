@@ -24,16 +24,21 @@ Location, Website: apna YouTube ya Instagram link daal do.
 ### 📌 Featured Projects
 | Project | What it does |
 |---|---|
-| [JARVIS Assistant]((https://github.com/loki404-claude/JARVIS-Desktop-Agent)) | Voice AI assistant with 3D GUI |
+| [JARVIS Assistant](https://github.com/loki404-claude/JARVIS-Desktop-Agent) | Voice AI assistant with 3D GUI |
 | [AI Voice Robot](link) | Robot controlled by voice using AI tool calling |
-| [Trading AI Assistant]([link](https://github.com/loki404-claude/AI-Trading-Desk-Pro)) | Chart analysis with AI (educational only) |
+| [Trading AI Assistant](https://github.com/loki404-claude/AI-Trading-Desk-Pro) | Chart analysis with AI (educational only) |
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=loki404-claude&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=loki404-claude&layout=compact&theme=tokyonight" height="150"/>
+  <img src="https://streak-stats.demolab.com/?user=loki404-claude&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/loki404-claude?style=for-the-badge&logo=github" alt="followers" />
+  <img src="https://img.shields.io/github/stars/loki404-claude/AI-Trading-Desk-Pro?style=for-the-badge&logo=github" alt="stars" />
 </p>
 
 ### 📫 Connect
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](your-link)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](your-link)
+[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/TUMHARA-PROFILE-LINK)
