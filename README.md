@@ -24,9 +24,9 @@ Location, Website: apna YouTube ya Instagram link daal do.
 ### 📌 Featured Projects
 | Project | What it does |
 |---|---|
-| [JARVIS Assistant](link) | Voice AI assistant with 3D GUI |
+| [JARVIS Assistant]((https://github.com/loki404-claude/JARVIS-Desktop-Agent)) | Voice AI assistant with 3D GUI |
 | [AI Voice Robot](link) | Robot controlled by voice using AI tool calling |
-| [Trading AI Assistant](link) | Chart analysis with AI (educational only) |
+| [Trading AI Assistant]([link](https://github.com/loki404-claude/AI-Trading-Desk-Pro)) | Chart analysis with AI (educational only) |
 
 ### 📊 GitHub Stats
 <p align="center">
