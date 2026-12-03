@@ -1,4 +1,4 @@
-loki404-claude
+<h3>loki404-claude<h3>
 
 Building AI assistants, voice robots & trading tools in Python | Groq, ESP32, PyQt5
 Python dev | AI projects, robotics, automation | Learning in public
@@ -16,10 +16,10 @@ Location, Website: apna YouTube ya Instagram link daal do.
 - 🎥 I share my builds on YouTube / Instagram: [your link]
 
 ### 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://www.python.org/downloads/release/python-3120/)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://code.visualstudio.com/download)
+![Git](https://git-scm.com/install/)
 
 ### 📌 Featured Projects
 | Project | What it does |
@@ -41,4 +41,4 @@ Location, Website: apna YouTube ya Instagram link daal do.
 ### 📫 Connect
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](your-link)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](your-link)
-[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/TUMHARA-PROFILE-LINK)
+[![Facebook](https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1KTBavBUQf/)
